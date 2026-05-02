@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**rensei-agent/rensei-agent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Rensei Agent
+                                               
+Attribution identity for AI coding sessions run on the [Rensei AI](https://rensei.ai) platform. Each commit attributed to this     
+account was authored by an autonomous coding session under human direction.
+                                                                                                                                     
+Every commit:                                                                                                      
+                                                                                                                      
+- is authored by an autonomous coding session, under direction from a human operator;
+- is governed at runtime by Cedar policy at Layer 6, before any verb executes;
+- is traced through the Rensei audit chain end-to-end.                                                                             
+                             
+This account aggregates attribution across all Rensei platform users. The accountable human for any specific commit is the platform user who directed that session.               
+                                                                                                                      
+For platform context: [rensei.ai](https://rensei.ai).
